@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-vfs"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Virtual filesystem layer: mount table, canonical path resolution, and filesystem trait for SigmaOS"
+upstream = []
+
+[contract]
+provides = ["vfs", "mount-table", "path-resolution"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Concrete filesystem drivers (sigmafs, tmpfs) and syscall integration"

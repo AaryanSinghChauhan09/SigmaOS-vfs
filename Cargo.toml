@@ -1,0 +1,22 @@
+[package]
+name = "sigmaos_vfs"
+version = "0.1.0"
+edition = "2021"
+authors = ["SigmaOS Team"]
+description = "Virtual filesystem layer for SigmaOS: mount table, path resolution, and filesystem trait"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-vfs"
+readme = "README.md"
+keywords = ["vfs", "filesystem", "mount", "os"]
+categories = ["os", "filesystem"]
+
+[dependencies]
+thiserror = "1.0"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev]
+opt-level = 0
+debug = false
+incremental = false
