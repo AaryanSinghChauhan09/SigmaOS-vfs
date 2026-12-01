@@ -105,7 +105,7 @@ impl MountTable {
         for (mp, m) in &self.mounts {
             if p.starts_with(mp) {
                 let depth = mp.components().count();
-                if best.map_or(true, |(_, d)| depth > d) {
+                if best.is_none_or(|(_, d)| depth > d) {
                     best = Some((m, depth));
                 }
             }
