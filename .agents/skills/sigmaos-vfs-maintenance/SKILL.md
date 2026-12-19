@@ -1,6 +1,6 @@
 ---
 name: sigmaos-vfs-maintenance
-description: Maintain SigmaOS-vfs (system): Virtual filesystem layer: mount table, canonical path resolution, and filesystem trait for SigmaOS
+description: "Maintain SigmaOS-vfs (system): Virtual filesystem layer: mount table, canonical path resolution, and filesystem trait for SigmaOS"
 ---
 
 # SigmaOS-vfs Maintenance & Parity Skill
