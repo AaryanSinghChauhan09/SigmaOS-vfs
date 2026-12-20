@@ -28,5 +28,5 @@ cargo fmt
 
 ## See Also
 
-- [SigmaOS-memory-manager](../SigmaOS-memory-manager/README.md) — physical frame allocator
-- [SigmaOS-initramfs](../SigmaOS-initramfs/README.md) — initramfs image builder
+- [SigmaOS-memory-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-memory-manager) — physical frame allocator
+- [SigmaOS-initramfs](https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs) — initramfs image builder
