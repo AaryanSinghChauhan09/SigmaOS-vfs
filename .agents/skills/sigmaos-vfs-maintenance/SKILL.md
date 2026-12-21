@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-vfs` code, tests, manifests, or docum
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "vfs", "mount-table", "path-resolution" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** Compiles and passes AAA unit tests
+- **Next Milestone:** Concrete filesystem drivers (sigmafs, tmpfs) and syscall integration
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ 2dd4f69; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
