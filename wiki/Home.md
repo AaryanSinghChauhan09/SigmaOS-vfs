@@ -4,7 +4,7 @@ Virtual filesystem layer: mount table, canonical path resolution, and filesystem
 
 ## Overview
 
-`SigmaOS-vfs` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-vfs` — Virtual filesystem layer: mount table, canonical path resolution, and filesystem trait for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
