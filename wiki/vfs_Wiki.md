@@ -6,7 +6,7 @@ Virtual filesystem layer: mount table, canonical path resolution, and filesystem
 
 SigmaOS-vfs is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `vfs` `mount-table` `path-resolution`
+**Provides:** `vfs`, `mount-table`, `path-resolution`
 
 **Depends on:** (none)
 
