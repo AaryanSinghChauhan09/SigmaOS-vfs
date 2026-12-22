@@ -1,32 +1,43 @@
 # SigmaOS-vfs
 
-Virtual filesystem layer for SigmaOS.
+> Virtual filesystem layer — mount table, canonical path resolution, filesystem trait
 
-- `MountTable` — mount/unmount with longest-prefix resolution
-- `normalize` — canonical absolute path resolution (`.`/`..` collapse)
-- `VfsError` — typed error surface for mount and path failures
+SigmaOS's VFS abstraction: an in-memory mount table, canonical path
+resolution (handling `.`, `..`, symlinks), and the `Filesystem` trait that
+concrete drivers implement.
 
-## Usage
+## Details
 
-```rust
-use sigmaos_vfs::MountTable;
-
-let mut mt = MountTable::new();
-mt.mount("/", "sigmafs", false)?;
-mt.mount("/home", "ext4", true)?;
-let (mount, rel) = mt.resolve("/home/user/file")?;
-```
+- **Kind:** library (`sigmaos_vfs`)
+- **Language:** Rust
+- **Maturity:** Implemented — compiles and passes AAA unit tests
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy
-cargo fmt
+cargo build --release
+cargo test --lib
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
+
+## Usage
+
+Library crate — consumed by filesystem drivers and the kernel VFS layer.
+Public surface: mount-table operations, `resolve()` canonicalization, and
+the `Filesystem` trait.
+
+## What's next
+
+Concrete filesystem drivers (`sigmafs`, `tmpfs`) and syscall integration —
+see `COMPONENT.toml`.
+
+## Provides
+
+`vfs`, `mount-table`, `path-resolution` (per `COMPONENT.toml`).
 
 ## See Also
 
-- [SigmaOS-memory-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-memory-manager) — physical frame allocator
-- [SigmaOS-initramfs](https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs) — initramfs image builder
+- [SigmaOS-fs](https://github.com/AaryanSinghChauhan09/SigmaOS-fs)
+- [SigmaOS-kernel](https://github.com/AaryanSinghChauhan09/SigmaOS-kernel)
