@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Virtual filesystem layer: mount table, canonical path resolution, and filesystem trait for SigmaOS"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
